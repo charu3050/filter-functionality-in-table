@@ -1,0 +1,31 @@
+<h1>App Component!</h1>
+<h2>Fork this before doing any work</h2>
+<div>
+
+  <label>Search Box</label>
+  <input type=text [(ngModel)]="searchValue"/>
+  <button type="button" (click)="onSearch()">Search</button>
+</div>
+
+<br>
+<table>
+  <thead>
+    <th>Id</th>
+    <th>Name</th>
+    <th>Username</th>
+    <th>Email</th>
+    <th>City</th>
+    <th>Website</th>
+  </thead>
+  <tbody>
+    <tr *ngFor="let user of filteredData">
+    <td>{{user.id}}</td>
+    <td>{{user.name}}</td>
+    <td>{{user.username}}</td>
+    <td>{{user.email}}</td>
+    <td>{{user.address.city}}</td>
+    <td>{{user.website}}</td>
+    </tr>
+  </tbody>
+
+</table>
